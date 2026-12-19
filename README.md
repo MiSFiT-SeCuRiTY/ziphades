@@ -23,6 +23,16 @@
 > 💡 **100% Offline** · No internet · No telemetry · No registration · No installer  
 > ⚠️ *If Windows Defender / SmartScreen warns on first run (known PyInstaller false positive), click **More info → Run anyway**.*
 
+
+---
+
+## 🎥 Tutorial (Tap to play on YouTube)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=BmZ4K3iPJMw">
+    <img src="https://img.youtube.com/vi/BmZ4K3iPJMw/maxresdefault.jpg" width="800" alt="SaveSweep Tutorial">
+  </a>
+</p>
+
 ---
 
 ## 🎯 What is ZIPHADES?
