@@ -1,4 +1,5 @@
 <div align="center">
+<img width="1500" height="700" alt="gpt-image-2 5-sunburst_Create_a_wide_1280x640_GitHub_social_preview_banner_in_a_dark_technical_Black_Op-0" src="https://github.com/user-attachments/assets/bd7e80dc-cb2a-4395-aebb-01cb0dcda14c" />
 
 # 🛡️ ZIPHADES — BLACK OPS EDITION
 ### 📦 Archive Research & Security Workstation
